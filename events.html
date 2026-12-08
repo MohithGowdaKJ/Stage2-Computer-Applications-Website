@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | Computer Applications Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html">CA Department</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a class="active" href="events.html">Events</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact / Join</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">What's happening</p>
+                <h1>Department Events</h1>
+                <p>Activities that bring students together to learn and share.</p>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="event-tools">
+                <label for="event-filter">Filter events:</label>
+                <select id="event-filter">
+                    <option value="all">All events</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="competition">Competition</option>
+                    <option value="guest-session">Guest Session</option>
+                </select>
+            </div>
+            <p class="filter-status" id="filter-status" aria-live="polite">Showing all events</p>
+            <div class="card-grid" id="event-list">
+                <article class="card event-card" data-category="workshop">
+                    <div class="event-placeholder">EVENT 01</div>
+                    <p class="eyebrow">Workshop</p>
+                    <h2>Web Development Workshop</h2>
+                    <p>A beginner-friendly session introducing website structure and design.</p>
+                    <p class="event-date">Date: To be announced</p>
+                </article>
+                <article class="card event-card" data-category="competition">
+                    <div class="event-placeholder">EVENT 02</div>
+                    <p class="eyebrow">Competition</p>
+                    <h2>Student Project Showcase</h2>
+                    <p>Students present their ideas, projects, and practical learning outcomes.</p>
+                    <p class="event-date">Date: To be announced</p>
+                </article>
+                <article class="card event-card" data-category="guest-session">
+                    <div class="event-placeholder">EVENT 03</div>
+                    <p class="eyebrow">Guest Session</p>
+                    <h2>Technology Talk</h2>
+                    <p>An interactive session on current technology and career opportunities.</p>
+                    <p class="event-date">Date: To be announced</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© 2026 Computer Applications Department</p>
+            <p>Learning • Innovation • Community</p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact / Join | Computer Applications Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html">CA Department</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="events.html">Events</a>
+                <a href="gallery.html">Gallery</a>
+                <a class="active" href="contact.html">Contact / Join</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Connect with us</p>
+                <h1>Contact / Join</h1>
+                <p>Get in touch with the Computer Applications Department.</p>
+            </div>
+        </section>
+        <section class="section container contact-layout">
+            <div class="content-panel">
+                <h2>Contact Information</h2>
+                <p>For department enquiries, use the contact details below.</p>
+                <p><strong>Email:</strong> department@gmail.com</p>
+                <p><strong>Phone:</strong> +91 1234567890 </p>
+                <p><strong>Address:</strong> College Campus, Department Office</p>
+            </div>
+            <div class="content-panel">
+                <h2>Join Our Community</h2>
+                <p>Students interested in department activities can contact the department office for further information.</p>
+                <a class="button" href="mailto:department@gmail.com">Email the Department</a>
+            </div>
+            <div class="content-panel form-panel">
+                <h2>Send an Enquiry</h2>
+                <p>Complete the form below. All fields are checked in your browser; no information is sent to a server.</p>
+                <form id="contact-form" novalidate>
+                    <div class="form-field"><label for="full-name">Full name</label><input id="full-name" name="fullName" type="text" autocomplete="name" required minlength="2"><small class="field-error" id="name-error"></small></div>
+                    <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required><small class="field-error" id="email-error"></small></div>
+                    <div class="form-field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required minlength="3"><small class="field-error" id="subject-error"></small></div>
+                    <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10"></textarea><small class="field-error" id="message-error"></small></div>
+                    <button class="button form-submit" type="submit">Submit Enquiry</button>
+                    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© 2026 Computer Applications Department</p>
+            <p>Learning • Innovation • Community</p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
